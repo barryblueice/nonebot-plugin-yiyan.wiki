@@ -1,1 +1,1 @@
-Welcome to the nonebot_yiyan wiki!
+本wiki将教你如何申请文心千帆api
